@@ -113,7 +113,8 @@ class LudoHandler(BaseHTTPRequestHandler):
             if parsed.path == "/":
                 return self.send_file(STATIC_DIR / "index.html")
             if parsed.path.startswith("/static/"):
-                return self.send_file(STATIC_DIR / parsed.path.removeprefix("/static/"))
+                static_path = parsed.path[len("/static/"):]
+                return self.send_file(STATIC_DIR / static_path)
             parts = parsed.path.strip("/").split("/")
             if len(parts) == 3 and parts[:2] == ["api", "rooms"]:
                 room = get_room(parts[2])
