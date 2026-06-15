@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>双人联机飞行棋</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>双人联机飞行棋</h1>
+    <section class="panel">
+      <button id="createRoom">创建房间</button>
+      <form id="joinForm">
+        <input id="roomInput" placeholder="输入房间号" autocomplete="off" />
+        <button type="submit">加入房间</button>
+      </form>
+    </section>
+
+    <section id="game" class="panel hidden">
+      <div class="room-line">
+        <strong>房间：</strong><span id="roomId"></span>
+        <button id="copyRoom">复制房间号</button>
+      </div>
+      <p id="status"></p>
+      <div id="players" class="players"></div>
+      <div class="actions">
+        <button id="rollDie">掷骰</button>
+        <span id="die"></span>
+      </div>
+      <p class="hint">规则简化：每名玩家 4 枚棋子，掷到 6 可起飞并连掷，全部到达 57 步终点获胜。</p>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
