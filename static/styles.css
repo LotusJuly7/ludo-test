@@ -1,0 +1,21 @@
+:root { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #172033; background: #f4f7fb; }
+body { margin: 0; }
+.app { max-width: 920px; margin: 0 auto; padding: 32px 16px; }
+h1 { text-align: center; }
+.panel { background: white; border-radius: 18px; box-shadow: 0 16px 40px rgba(23, 32, 51, .08); margin: 18px 0; padding: 22px; }
+.hidden { display: none; }
+button, input { border-radius: 10px; border: 1px solid #cbd5e1; font: inherit; padding: 10px 14px; }
+button { background: #2563eb; color: white; cursor: pointer; border: none; }
+button:disabled { background: #94a3b8; cursor: not-allowed; }
+form { display: inline-flex; gap: 8px; margin-left: 12px; }
+.room-line { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.players { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: 16px; }
+.player { border: 2px solid #e2e8f0; border-radius: 16px; padding: 16px; }
+.player.red { border-color: #ef4444; }
+.player.blue { border-color: #3b82f6; }
+.pieces { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 12px; }
+.piece { background: #f8fafc; border: 1px solid #cbd5e1; color: #172033; min-height: 54px; }
+.piece.ready { outline: 3px solid #22c55e; }
+.actions { align-items: center; display: flex; gap: 16px; margin-top: 18px; }
+#die { font-size: 2rem; font-weight: 800; }
+.hint { color: #64748b; }
